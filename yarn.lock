@@ -4805,7 +4805,14 @@ eventsource@2.0.2:
   resolved "https://registry.yarnpkg.com/eventsource/-/eventsource-2.0.2.tgz#76dfcc02930fb2ff339520b6d290da573a9e8508"
   integrity sha512-IzUmBGPR3+oUG9dUeXynyNmf91/3zUSJg1lCktzKw47OXuhco54U3r9B7O4XX+Rb1Itm9OZ2b0RkTs10bICOxA==
 
-eventsource@^5.1.4, eventsource@^5.1.5:
+eventsource@^5.1.4:
+  version "5.1.7"
+  resolved "https://registry.yarnpkg.com/eventsource/-/eventsource-5.1.7.tgz#fadc1a55148532ebb31763cb9520884ab8eca0e3"
+  integrity sha512-MzBqNWNpfn300CFN8Cj32IJTnt43aDh/rY+cZOxW7Ph8PreCzz1RnR6otijBoUPk1oep1/H9xQggUb86FUlRTw==
+  dependencies:
+    eventsource-parser "^4.1.3"
+
+eventsource@^5.1.5:
   version "5.1.5"
   resolved "https://registry.yarnpkg.com/eventsource/-/eventsource-5.1.5.tgz#0c0d02f432fac409f87040154983d0742592bb60"
   integrity sha512-Z41ZPzy7CM1NgAKgrG6pzPdOSimaly20ZY3+6opMQw/VEso+xhPWX4asJT2WAX8zPyFitV3C1+WJMWSLKSlAWg==
@@ -6814,9 +6821,9 @@ safe-buffer@~5.1.0, safe-buffer@~5.1.1:
   integrity sha512-YZo3K82SD7Riyi0E1EQPojLz7kpepnSQI9IyPbHHg1XXXevb5dJI7tpyN2ADxGcQbHG7vcyRHk0cbwqcQriUtg==
 
 sanity-plugin-iframe-pane@^5.0.0:
-  version "5.0.44"
-  resolved "https://registry.yarnpkg.com/sanity-plugin-iframe-pane/-/sanity-plugin-iframe-pane-5.0.44.tgz#1d76e979df339cc13c8762bec7e03e6135849134"
-  integrity sha512-nlaJP41K71ajzo8meQ6pmXuWsCUVvOkvS9z8a5NlkpspjmkpR0TnH6hIQ/G+65lN/Jn99DDZTmam0iZmP+FC5g==
+  version "5.0.45"
+  resolved "https://registry.yarnpkg.com/sanity-plugin-iframe-pane/-/sanity-plugin-iframe-pane-5.0.45.tgz#7acb5831877d7c40057a38d159accebd7fd1c127"
+  integrity sha512-rKyDVyRYiTmcrhinTqGFgWstUo16DQ0uciSqdDr3wZOPkVO9kI9GW06lhUMjERC6x5RCKLItUH8zFi2QqpGiow==
   dependencies:
     "@sanity/client" "^8.17.0"
     "@sanity/icons" "^5.4.0"
@@ -7464,10 +7471,15 @@ undici@7.30.1:
   resolved "https://registry.yarnpkg.com/undici/-/undici-7.30.1.tgz#360b3de104b94abc52729aa1a4a07e027aa71f73"
   integrity sha512-03KrMbjIFDWQR5RNPrSw3bd1r12JpyFQl9/yxjUbJtqkjmllqC5lFjZh6ujeuJCKr8EOQvRW872Oy/az+nLYxg==
 
-undici@^7.25.0, undici@^7.30.1:
+undici@^7.25.0:
   version "7.30.2"
   resolved "https://registry.yarnpkg.com/undici/-/undici-7.30.2.tgz#26c6acb0ffe838f823511f8cb79a8d530652135e"
   integrity sha512-mLyPQnHwUxaM/rideoK/+KL8DaAJLRl4aBCfmX444aCSLnIaomqPLtNRe2jdCYcsk5wZzXrDIQC8ZeYNRAYyIA==
+
+undici@^7.30.1:
+  version "7.30.3"
+  resolved "https://registry.yarnpkg.com/undici/-/undici-7.30.3.tgz#5871f5c7332cc3c42f577c0420f4378ffa2c4588"
+  integrity sha512-Zlb+QdzEW3+j3Yt5GyAycC7nFHhrGQaZhK0C65WWslTvEh11sN3G5EkBkboFt+dcNZEGSFuK3XoDSq6YqmXo5Q==
 
 undici@^8.12.3:
   version "8.13.1"
