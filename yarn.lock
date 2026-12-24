@@ -1454,7 +1454,7 @@
     "@floating-ui/core" "^1.8.1"
     "@floating-ui/utils" "^0.2.13"
 
-"@floating-ui/react-dom@^2.1.9":
+"@floating-ui/react-dom@^2.1.10", "@floating-ui/react-dom@^2.1.9":
   version "2.1.10"
   resolved "https://registry.yarnpkg.com/@floating-ui/react-dom/-/react-dom-2.1.10.tgz#3569c06347f21d88bc055c33fb8bbed0397e4f7e"
   integrity sha512-rbjyfi7cBNlrZQ1lV1v1WDz3U8C9licdR8uN0f2c3k3Oe7ows+ZEX8wXeMAeJDPaum007laTEP2P3KesMNOd3Q==
@@ -3154,16 +3154,16 @@
     "@sanity/media-library-types" "^1.8.0"
 
 "@sanity/ui@^4.0.0":
-  version "4.4.14"
-  resolved "https://registry.yarnpkg.com/@sanity/ui/-/ui-4.4.14.tgz#a3d7ec2f4efd3a561613284a6543f4dc3af1c8b9"
-  integrity sha512-FWPcRFG8+vPNoqskQWj93PZiIAC5xN3yTu1cYEvVVJjJEebq2lC4WFprwG1+8bm4ZkEVeTFOkrgk3tuiouYnPg==
+  version "4.4.17"
+  resolved "https://registry.yarnpkg.com/@sanity/ui/-/ui-4.4.17.tgz#27cbbe223a373c98b53d89c28736d9f583110eb1"
+  integrity sha512-NwJoVRzlKVIitbrKfM+XMbcfo/1GVUgxhVIuoQA9VvMXo1pa5n0CAmyX06epB2mtbAg05AXlz9VtI8qSjWV0vA==
   dependencies:
-    "@floating-ui/react-dom" "^2.1.9"
+    "@floating-ui/react-dom" "^2.1.10"
     "@sanity/color" "^3.0.9"
-    "@sanity/icons" "^5.4.0"
+    "@sanity/icons" "^5.4.1"
     clsx "^2.1.1"
     csstype "3.2.3"
-    motion "^14.14.0"
+    motion "^15.0.3"
     react-is "^19.3.1"
     react-refractor "^4.0.0"
     use-effect-event "^2.0.4"
@@ -6048,7 +6048,7 @@ motion@^14.10.1, motion@^14.13.0, motion@^14.14.0:
     framer-motion "14.14.0"
     tslib "^2.4.0"
 
-motion@^15.0.1:
+motion@^15.0.1, motion@^15.0.3:
   version "15.0.3"
   resolved "https://registry.yarnpkg.com/motion/-/motion-15.0.3.tgz#6e9fe04ce4d80c3935491977f11f6afd9f320970"
   integrity sha512-TNEN/ALprlMM/uhPSZyTnf3volbuE383YZ2U54Vs46KMahPt6nUu6uE5/d/S3IkGgkFiF4Eo/x4bbgjP/8JBgQ==
